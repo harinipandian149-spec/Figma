@@ -104,7 +104,8 @@ Select the specific frame while generating code using Anima plugin.
 
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-08 141320.png>)
+<img width="1240" height="440" alt="Screenshot 2026-12-10 092220" src="https://github.com/user-attachments/assets/366220cb-3d6f-4f0a-b00c-695d100903a4" />
+
 
 
 ## RESULT:
