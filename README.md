@@ -1,5 +1,5 @@
-# Ex08 Event Registration Web Application
-## Date:
+# Ex09 Event Registration Web Application
+## Date:10/12/2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration using Figma UI tool.
@@ -34,9 +34,77 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="android-medium" ><img class="pexels-chuck" src="img/pexels-chuck-2834917-1.png" />
+<img class="sec-logo" src="img/sec-logo-01as-1.png" />
+<div class="rectangle" ></div>
+<div class="div" ></div>
+<div class="text-wrapper" >REGISTER</div>
+<div class="text-wrapper-2" >LOGIN</div>
+<div class="text-wrapper-3" >SPORTS DAY EVENT</div></div>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="android-medium" ><img class="pexels-chuck" src="img/pexels-chuck-2834917-1.png" />
+<img class="sec-logo" src="img/sec-logo-01as-1.png" />
+<div class="rectangle" ></div>
+<div class="div" ></div>
+<div class="text-wrapper" >REGISTER</div>
+<div class="text-wrapper-2" >LOGIN</div>
+<div class="text-wrapper-3" >SPORTS DAY EVENT</div></div>
+</body>
+</html>
+
+
+   <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="image" ><img class="pexels-chuck" src="img/pexels-chuck-2834917-2.png" /></div>
+</body>
+</html>
+
+ <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="image" ><img class="pexels-chuck" src="img/pexels-chuck-2834917-2.png" /></div>
+</body>
+</html>
+```
 
 
 ## OUTPUT:
+![alt text](<Screenshot 2026-12-08 141320.png>)
 
 
 ## RESULT:
